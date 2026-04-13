@@ -86,4 +86,4 @@ At least 2 *weechat* instances must be opened for this: one to send messages and
 
     <img width="617" height="356" alt="image" src="https://github.com/user-attachments/assets/ea9642b5-556f-42c7-be0f-e2682b4a21ff" />
 
-    (SS taken on the same channel but using recent *colorize_nicks.py*)
+    (SS taken on the same channel but using a recent *colorize_nicks.py*)
