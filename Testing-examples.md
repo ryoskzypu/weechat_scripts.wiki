@@ -1,0 +1,1 @@
+This page documents examples of tests on how to reproduce/fix a *weechat* script developed on this repo.
